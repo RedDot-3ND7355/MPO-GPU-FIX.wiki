@@ -1,1 +1,1 @@
-Welcome to the AMD-GPU-FIX wiki!
+Welcome to the MPO-GPU-FIX wiki!
