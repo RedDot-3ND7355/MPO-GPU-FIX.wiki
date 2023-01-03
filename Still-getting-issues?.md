@@ -1,4 +1,4 @@
-The usual case when users still get issues after attempting the MPO Fix & ULPS Tweak is usually because of the following:
+The usual case when users still get issues after attempting the MPO Fix & ULPS Tweak is usually fixed by doing the following:
 
 ***
 
