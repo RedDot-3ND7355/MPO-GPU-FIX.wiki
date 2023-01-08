@@ -15,9 +15,14 @@ and make sure you toggle on the "MPO Fix".
 
 NOTE: Toggle off ULPS (Optional, AMD ONLY)
 
-
 ***
 
+Additional stuff on windows that causes issues depending on user specs that can be disabled safely:
+- Variable Refresh Rate **(Settings -> System -> Display -> Graphics -> Default Graphic Settings)**
+- Game Mode **(Settings -> Gaming -> Game Mode)**
+- Game DVR Aka "Record what happened" **(Settings -> Gaming -> Captures)**
+
+***
 
 **All in all**, doing these steps should solve your issues.
 If you still experience any issues after doing all of these steps
