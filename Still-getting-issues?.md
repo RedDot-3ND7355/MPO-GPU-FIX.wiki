@@ -17,6 +17,13 @@ NOTE: Toggle off ULPS (Optional, AMD ONLY)
 
 ***
 
+Getting TDR Errors/GPU Timeout errors?
+- You can toggle on TDR Fix on v3 version of this tool.
+
+More info here: https://github.com/RedDot-3ND7355/MPO-GPU-FIX/wiki/TDR
+
+***
+
 Additional stuff on windows that causes issues depending on user specs that can be disabled safely:
 - Variable Refresh Rate **(Settings -> System -> Display -> Graphics -> Default Graphic Settings)**
 - Game Mode **(Settings -> Gaming -> Game Mode)**
