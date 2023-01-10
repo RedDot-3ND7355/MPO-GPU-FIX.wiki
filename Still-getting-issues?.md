@@ -8,7 +8,7 @@ The usual case when users still get issues after attempting the MPO Fix & ULPS T
 NOTE: You can reapply your DOCP/XMP Profile after doing any of the above.
 
 - DDU in Safe Mode do prevent any older drivers from causing conflicts (Such as chipset, audio, lan & graphics)
-- Update to latest Drivers (Usually provided by your motherboard model & manifacturer's support page)
+- Update to latest Drivers (Usually provided by your motherboard model & manufacturer's support page)
 
 After attempting all of the above (in order), feel free to open "MPOGPUFIX.exe"
 and make sure you toggle on the "MPO Fix". 
