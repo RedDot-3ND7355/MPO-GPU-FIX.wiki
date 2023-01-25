@@ -26,6 +26,11 @@ More info here: https://github.com/RedDot-3ND7355/MPO-GPU-FIX/wiki/TDR
 
 ***
 
+Getting stutters with high framerate monitors (and multiple monitors) such as 240HZ? Here's a workaround:
+- Lower the HZ **(Settings -> System -> Display -> Advanced Display -> Choose Refresh Rate lower than 240 for all monitors)**
+
+***
+
 Additional stuff on windows that causes issues depending on user specs that can be disabled safely:
 - Variable Refresh Rate **(Settings -> System -> Display -> Graphics -> Default Graphic Settings)**
 - Game Mode **(Settings -> Gaming -> Game Mode)**
