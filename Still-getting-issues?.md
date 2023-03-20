@@ -31,7 +31,7 @@ Getting stutters with high framerate monitors (and multiple monitors) such as 24
 
 ***
 
-Still getting flickering with MPO Disabled on your AMD GPU? You might be affected by the Freesync bug.
+Still getting flickers with MPO Disabled on your AMD GPU? You might be affected by the Freesync bug.
 There's only 2 things you need to do to solve this issue:
 - Open your monitors settings then turn off FreeSync
 - Open your AMD Software and disable FreeSync on there as well for all Displays **(Settings Cog -> Display -> AMD FreeSync -> Off)**
