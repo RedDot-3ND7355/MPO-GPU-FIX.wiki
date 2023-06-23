@@ -26,6 +26,11 @@ More info here: https://github.com/RedDot-3ND7355/MPO-GPU-FIX/wiki/TDR
 
 ***
 
+Getting performance drops while having overlays for your game activated or when recording your games?
+- You can toggle on HAGS Fix on v4 version of this tool.
+
+***
+
 Getting stutters with high framerate monitors (and multiple monitors) such as 240HZ? Here's a workaround:
 - Lower the HZ **(Settings -> System -> Display -> Advanced Display -> Choose Refresh Rate lower than 240 for all monitors)**
 
