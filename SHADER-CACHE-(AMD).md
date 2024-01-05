@@ -1,4 +1,4 @@
-How do I use "Shader Cache" Dropdown?
+## How do I use "Shader Cache" Dropdown?
 
 On AMD Systems only, there will be a dropdown for "Shader Cache".
 
@@ -11,20 +11,20 @@ Reboot to apply change.
 
 ***
 
-What is a "Shader Cache":
+## What is a "Shader Cache":
 
 Shader Cache allows for faster loading times in games and reduced CPU usage by compiling and storing frequently used game shaders, rather than regenerating them each time they are needed. Shader Cache is set to AMD optimized by default and can be disabled globally by setting the feature to off.
 
 ***
 
-Why is there "AMD Optimized", "ON" and "OFF"?
+## Why is there "AMD Optimized", "ON" and "OFF"?
 
 (AMD Optimized) has it's own settings/tuned rather than using plain shader cache (ON).
 (OFF) only disables Shader Cache.
 
 ***
 
-Why does using AMD Optimized reduce my system performance?
+## Why does using AMD Optimized reduce my system performance?
 
 Well to be honest. It's a per case situation. For some games and per hardware. Having the Shader Cache use "AMD Optimized" will augment the time frame instead of reducing it. Resulting in a choppy feel and delayed response AT high fps. Which can be remediated by switching it to "ON" then rebooting.
 
