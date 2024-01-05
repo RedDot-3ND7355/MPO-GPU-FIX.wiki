@@ -29,6 +29,15 @@ More info here: https://github.com/RedDot-3ND7355/MPO-GPU-FIX/wiki/TDR
 Getting performance drops while having overlays for your game activated or when recording your games?
 - You can toggle on HAGS Fix on v4 version of this tool.
 
+More info here: https://github.com/RedDot-3ND7355/MPO-GPU-FIX/wiki/HAGS
+
+***
+
+Getting good fps but still feels choppy and unresponsive at times? You might be victim of bad frame time.
+- You can use the shader cache dropdown and set it to "ON" on v5 version of this tool.
+
+More info here: https://github.com/RedDot-3ND7355/MPO-GPU-FIX/wiki/SHADER-CACHE-(AMD)
+
 ***
 
 Getting stutters with high framerate monitors (and multiple monitors) such as 240HZ? Here's a workaround:
