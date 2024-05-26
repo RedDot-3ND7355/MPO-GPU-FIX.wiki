@@ -40,6 +40,13 @@ More info here: https://github.com/RedDot-3ND7355/MPO-GPU-FIX/wiki/SHADER-CACHE-
 
 ***
 
+Getting black screens and TDR not recovering your gpu drivers? You might be victim of bad TDRLevel setting.
+- You can use the tdrlevel dropdown and set it to "Def" for default on v6 version of this tool.
+
+More info here: https://github.com/RedDot-3ND7355/MPO-GPU-FIX/wiki/TDRLevel
+
+***
+
 Getting stutters with high framerate monitors (and multiple monitors) such as 240HZ? Here's a workaround:
 - Lower the HZ **(Settings -> System -> Display -> Advanced Display -> Choose Refresh Rate lower than 240 for all monitors)**
 
