@@ -31,7 +31,8 @@ RDNA v2+ Cards (up to now):
 
 **Please DO NOT set DX9 NAVI with Regular DX11 OR Full DXNAVI on Polaris, Vega or APU's to prevent issues!**
 
-This feature was inspired by: https://nimez-dxswitch.pages.dev/NzDXSwitch for reference.
+This feature was made possible due to this doc: https://nimez-dxswitch.pages.dev/NzDXSwitch
+and inspired by: https://github.com/cbk0313/Radeon-DX-Configurator
 
 More info will be added to this wiki in a few hours or days :)
 I'm currently working on it
