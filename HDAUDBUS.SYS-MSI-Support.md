@@ -6,6 +6,9 @@ This option enables **Message Signaled Interrupts** (MSI) mode for the AMD GPU a
 ### What is MSI Mode?
 MSI is a more efficient way for devices to send interrupts to the CPU compared to the older line-based method. This can reduce latency and improve stability in some scenarios (especially with high refresh rate monitors or when using audio + gaming).
 
+### Microsoft Reference
+[Microsoft Docs - Message Signaled Interrupts](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/using-message-signaled-interrupts)
+
 ### How to use
 1. Open MPO-GPU-FIX
 2. Go to the **BSOD FIX / AUDIO** section
