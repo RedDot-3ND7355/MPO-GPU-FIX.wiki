@@ -1,5 +1,3 @@
-# DX - Navi Switches (AMD)
-
 This advanced feature allows switching between different DirectX compatibility modes, primarily for **Navi** GPUs.
 
 > **Preview from the tool:**
