@@ -18,4 +18,4 @@ Only use this if you still have severe stuttering, flickering, or crashes **afte
 3. Reboot
 4. Test thoroughly
 
-**Note:** This is a heavy-handed tweak. Use only if necessary and revert when possible.
+**Note:** This is a heavy-handed tweak. Use only if necessary and revert when possible. There is no official Microsoft documentation for this specific key, but it is widely used in the community.
