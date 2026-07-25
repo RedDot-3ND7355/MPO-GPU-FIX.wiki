@@ -1,91 +1,86 @@
-The usual case when users still get issues after attempting the MPO Fix & ULPS Tweak is usually fixed by doing the following:
+# Still getting issues?
 
-***
+If you still have problems after applying the MPO Fix (and optionally ULPS), try the following steps **in order**:
 
-- BIOS needs to be updated
-- BIOS CMOS Reset (Usually located on the the panel depending on models) or remove battery from motherboard for 15-20 seconds (make sure power is off and unplugged)
+### 1. Basic system maintenance
 
-NOTE: You can reapply your DOCP/XMP Profile after doing any of the above.
+- Update your **BIOS**
+- Perform a **CMOS reset** (or remove the motherboard battery for 15–20 seconds with the power unplugged)
+  - You can re-apply DOCP/XMP afterward
+- Run **DDU in Safe Mode** to completely remove old graphics, chipset, audio, and LAN drivers
+- Install the **latest drivers** from your motherboard manufacturer and GPU vendor
 
-- DDU in Safe Mode do prevent any older drivers from causing conflicts (Such as chipset, audio, lan & graphics)
-- Update to latest Drivers (Usually provided by your motherboard model & manufacturer's support page)
+### 2. Re-apply the tool fixes
 
-After attempting all of the above (in order), feel free to open "MPOGPUFIX.exe"
-and make sure you toggle on the "MPO Fix". 
+After the steps above:
 
-NOTE: Toggle off ULPS (Optional, AMD ONLY)
+1. Open **MPO-GPU-FIX**
+2. Make sure **MPO Fix** is toggled ON
+3. (AMD only) Toggle **ULPS** OFF if needed  
+   - **Do not disable ULPS on RX 9000 series**
+4. Reboot
 
-More info here: https://github.com/RedDot-3ND7355/MPO-GPU-FIX/wiki/ULPS
+### 3. Additional fixes depending on the symptom
 
+| Symptom | What to try |
+|---------|-------------|
+| TDR / "Display driver stopped responding" errors | Enable **TDR Fix** and set **TDRLevel** to Def |
+| Performance drops with overlays or while recording | Enable **HAGS Fix** |
+| Good FPS but still feels choppy / bad frame times (AMD) | Set **Shader Cache** to **ON** |
+| Still having severe issues after everything else | Try **Disable Overlays** (last resort) |
 
-***
+### 4. Still getting flickers with MPO disabled on AMD?
 
-Getting TDR Errors/GPU Timeout errors?
-- You can toggle on TDR Fix on v3+ version of this tool.
+You might be affected by the FreeSync bug. Try this:
 
-More info here: https://github.com/RedDot-3ND7355/MPO-GPU-FIX/wiki/TDR
+1. Open your **monitor’s OSD settings** and turn **FreeSync OFF**
+2. Open **AMD Software** → Settings (cog) → Display → **AMD FreeSync** → set to **Off** for all displays
+3. Optional: Try a better cable such as **DisplayPort 2.1** or **HDMI 2.1** (higher quality cables can improve signal integrity)
 
-***
+### 5. Other Windows settings that can cause issues
 
-Getting performance drops while having overlays for your game activated or when recording your games?
-- You can toggle on HAGS Fix on v4+ version of this tool.
+These can be disabled safely depending on your system:
 
-More info here: https://github.com/RedDot-3ND7355/MPO-GPU-FIX/wiki/HAGS
+- **Variable Refresh Rate**  
+  Settings → System → Display → Graphics → Default graphics settings → turn off Variable refresh rate
 
-***
+- **Game Mode**  
+  Settings → Gaming → Game Mode → Off
 
-Getting good fps but still feels choppy and unresponsive at times? You might be victim of bad frame time.
-- You can use the shader cache dropdown and set it to "ON" on v5+ version of this tool.
+- **Game DVR / “Record what happened”**  
+  Settings → Gaming → Captures → turn off background recording features
 
-More info here: https://github.com/RedDot-3ND7355/MPO-GPU-FIX/wiki/SHADER-CACHE-(AMD)
+### 6. Stutters on high refresh rate monitors (especially 240 Hz + multi-monitor)
 
-***
+Temporary workaround:
 
-Getting black screens and TDR not recovering your gpu drivers? You might be victim of bad TDRLevel setting.
-- You can use the tdrlevel dropdown and set it to "Def" for default on v6+ version of this tool.
+- Lower the refresh rate  
+  Settings → System → Display → Advanced display → set a lower refresh rate (e.g. 120 Hz or 144 Hz) on all monitors and test
 
-More info here: https://github.com/RedDot-3ND7355/MPO-GPU-FIX/wiki/TDRLevel
+### Related pages
 
-***
+- [MPO](https://github.com/RedDot-3ND7355/MPO-GPU-FIX/wiki/MPO)
+- [ULPS](https://github.com/RedDot-3ND7355/MPO-GPU-FIX/wiki/ULPS)
+- [TDR](https://github.com/RedDot-3ND7355/MPO-GPU-FIX/wiki/TDR)
+- [TDRLevel](https://github.com/RedDot-3ND7355/MPO-GPU-FIX/wiki/TDRLevel)
+- [HAGS](https://github.com/RedDot-3ND7355/MPO-GPU-FIX/wiki/HAGS)
+- [Shader Cache (AMD)](https://github.com/RedDot-3ND7355/MPO-GPU-FIX/wiki/SHADER-CACHE-(AMD))
+- [Disable Overlays](https://github.com/RedDot-3ND7355/MPO-GPU-FIX/wiki/Disable-Overlays)
 
-Getting stutters with high framerate monitors (and multiple monitors) such as 240HZ? Here's a workaround:
-- Lower the HZ **(Settings -> System -> Display -> Advanced Display -> Choose Refresh Rate lower than 240 for all monitors)**
+---
 
-***
+**Developer note**
 
-Wanting to solve overlays giving bad performance for your games and such without using mpo fix or disable overlays?
-This reg edit has been proven useful in many cases for those who wants to use the advantages of MPO.
-- You can toggle on OverlayMinFPS Fix on v7+ version of this tool.
+Following all the steps above should resolve the issue for most people.
 
-More info here: https://github.com/RedDot-3ND7355/MPO-GPU-FIX/wiki/OverlayMinFPS
+If you’re still having problems after doing everything listed here, the cause is likely something else — for example:
 
-***
+- A specific game being poorly optimized
+- Conflicting software or overlays
+- Driver conflicts (USB, chipset, audio, etc.)
+- Hardware issues (faulty GPU, RAM, motherboard, storage, etc.)
+- Bad or loosely connected cables
 
-Getting constant overlay issues like game stutters and bad performance?
-This reg edit will completely disable MPO and Overlays Windows features.
-- You can toggle on Disable Overlays on v7+ version of this tool.
+Double-check your cables and connections, and keep troubleshooting from there.
 
-More info here: https://github.com/RedDot-3ND7355/MPO-GPU-FIX/wiki/Disable-Overlays
-
-***
-
-Still getting flickers with MPO Disabled on your AMD GPU? You might be affected by the FreeSync bug.
-There's only 2 things you need to do to solve this issue:
-- Open your monitors settings then turn off FreeSync
-- Open your AMD Software and disable FreeSync on there as well for all Displays **(Settings Cog -> Display -> AMD FreeSync -> Off)**
-- OPTIONAL: Try better cable such as DP 2.1 (not below)
-
-***
-
-Additional stuff on windows that causes issues depending on user specs that can be disabled safely:
-- Variable Refresh Rate **(Settings -> System -> Display -> Graphics -> Default Graphic Settings)**
-- Game Mode **(Settings -> Gaming -> Game Mode)**
-- Game DVR Aka "Record what happened" **(Settings -> Gaming -> Captures)**
-
-***
-
-**All in all**, doing these steps should solve your issues.
-If you still experience any issues after doing all of these steps
-There might be something else causing it. From that point on, good luck!
-Could be a software, misoptimized games, other driver conflicts related to USB, hardware issues (faulty: board/ram/gpu/cpu/hdd/nvme/...)
-Check your cables, make sure they're plugged properly. The list of possibilities goes on and on...
+Good luck!
