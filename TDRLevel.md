@@ -1,15 +1,31 @@
-TDR (Timeout detection and recovery) is a feature of the Windows operating system introduced in Windows Vista. It detects response problems from a graphics card, and if a timeout occurs, depending on your TDRLevel setting, it will either try to recover or abandon the gpu which will result in a black screen and/or pc reboot entirely skipping the BSOD.
+# TDRLevel
 
-Having this feature (TDRLevel) off can cause your entire computer (mostly when playing games) to crash entirely when there is absolutely no issue at all by not having the right setting on.
+**TDRLevel** controls how Windows reacts when a GPU timeout is detected by the TDR system.
 
-Setting TDRLevel to "Def" (Default) will trigger your TDR to fix the crashes caused by gpu drivers and other errors on NVIDIA(mostly) & AMD GPUs.
+### TDRLevel values
 
-Note: If your TdrLevel is set to "(None)", it's completely normal. Do not panic, you can leave it as it is or change it if needed.
+| Value | Name                  | Description                          |
+|-------|-----------------------|--------------------------------------|
+| None  | (Default)             | Same as value 3                      |
+| 0     | TdrLevelOff           | Detection disabled (never use this)  |
+| 1     | TdrLevelBugcheck      | Forces a BSOD on timeout             |
+| 2     | TdrLevelRecoverVGA    | Not implemented                      |
+| 3     | TdrLevelRecover       | Recover on timeout (recommended)     |
 
-* TdrLevel (None)        |  Same as default value (3).
-* TdrLevelOff (0)        |  Detection disabled [Never set it to this value].
-* TdrLevelBugcheck (1)   |  Bug check on detected timeout; for example, no recovery.
-* TdrLevelRecoverVGA (2) |  Recover to VGA (not implemented).
-* TdrLevelRecover (3)    |  Recover on timeout (default value). 
+### When to use
 
-Table Source: https://learn.microsoft.com/en-us/windows-hardware/drivers/display/tdr-registry-keys
+- Set **TDRLevel** to **Def** (or 3) if it is currently set to something else.
+- Leave it on **None** if that is already showing — this is normal and equivalent to the default recovery behavior.
+
+### How to use
+
+1. Open **MPO-GPU-FIX**
+2. Set **TDRLevel** to **Def**
+3. Reboot
+4. Test your games
+
+### Note
+
+Setting TDRLevel to “None” is completely normal. There is usually no need to change it unless you are specifically troubleshooting timeout behavior.
+
+Microsoft documentation: [TDR Registry Keys](https://learn.microsoft.com/en-us/windows-hardware/drivers/display/tdr-registry-keys)
