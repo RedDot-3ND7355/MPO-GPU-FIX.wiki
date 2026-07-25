@@ -6,10 +6,13 @@ AMD:
 - RX5000 Series (Tested)
 - RX6000 Series (Tested)
 - RX7000 Series (Tested)
+- RX9000 Series (Tested)
 
 NVIDIA:
 - GTX 1600 Series (Tested)
+- RTX 2000 Series (Tested)
 - RTX 3000 Series (Tested)
+- RTX 4000 Series (Tested)
 
 Turning off MPO would solve:
 
