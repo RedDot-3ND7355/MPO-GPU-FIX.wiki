@@ -1,23 +1,50 @@
-MPO is "MultiPlane-Overlay"
-It's feature added by MS to win8.1/10/11 in 2021.
-Known for causing instability and system crashes on many systems.
+# MPO
 
-AMD:
-- RX5000 Series (Tested)
-- RX6000 Series (Tested)
-- RX7000 Series (Tested)
-- RX9000 Series (Tested)
+**MPO** stands for **Multi-Plane Overlay**.
 
-NVIDIA:
-- GTX 1600 Series (Tested)
-- RTX 2000 Series (Tested)
-- RTX 3000 Series (Tested)
-- RTX 4000 Series (Tested)
+It is a Windows feature (introduced in Windows 8.1 and improved in Windows 10/11) that allows the Desktop Window Manager (DWM) to composite multiple independent layers (planes) on the GPU. This can improve efficiency for overlays, video playback, and windowed apps, but it is also a very common source of instability on modern GPUs.
 
-Turning off MPO would solve:
+### What it does (when enabled by Windows)
 
-- System stutters (when using apps running on hardware acceleration / playing games / streaming / and more)
-- System crashes (when playing games on fullscreen / playing videos on fullscreen / and more)
-- Blackscreens/Flickering (Random on most cases, but more apparent during long term gameplay)
+- Allows hardware-accelerated composition of multiple display planes
+- Can reduce CPU/GPU load in some scenarios (video, overlays, etc.)
 
-[Here's a more in-depth documentation of MPO from MS](https://learn.microsoft.com/en-us/windows-hardware/drivers/display/multiplane-overlay-support)
+### Problems it commonly causes
+
+- Stuttering when alt-tabbing or multitasking
+- Fullscreen game / video crashes
+- Random black screens or flickering
+- Driver timeouts / TDR events
+- Issues with hardware-accelerated browsers, Discord, OBS, etc.
+
+### Supported / Affected GPUs
+
+**AMD**
+- RX 5000 Series
+- RX 6000 Series
+- RX 7000 Series
+- RX 9000 Series
+
+**NVIDIA**
+- GTX 1600 Series
+- RTX 20 Series
+- RTX 30 Series
+- RTX 40 Series
+- RTX 50 Series
+
+### When to use the MPO Fix
+
+Enable the MPO Fix in the tool if you experience any of the symptoms listed above.
+
+### How to use
+
+1. Open **MPO-GPU-FIX**
+2. Toggle **MPO Fix** ON
+3. Reboot
+4. Test your games / applications
+
+### Note
+
+Disabling MPO is one of the most effective and widely used fixes for modern GPU stuttering and instability issues. It is fully reversible.
+
+Microsoft documentation: [Multiplane Overlay Support](https://learn.microsoft.com/en-us/windows-hardware/drivers/display/multiplane-overlay-support)
