@@ -1,5 +1,27 @@
-TDR (Timeout detection and recovery) is a feature of the Windows operating system introduced in Windows Vista. It detects response problems from a graphics card, and if a timeout occurs, resets the card to recover a functional desktop environment and if it fails, it results in Blue Screen of Death.
+# TDR
 
-This feature can cause game crashes when there is absolutely no issue at all by restarting the gpu drivers.
+**TDR** stands for **Timeout Detection and Recovery**.
 
-Adding a bigger delay (rather than 2 seconds) to trigger TDR will fix these TDR errors on NVIDIA(mostly) & AMD GPUs.
+It is a Windows safety feature that monitors the graphics driver. If the GPU stops responding for too long (default is about 2 seconds), Windows resets the driver to try to recover. When this happens too aggressively, it can cause game crashes, black screens, or the classic “Display driver stopped responding and has recovered” message even when there is no real hardware problem.
+
+### What the TDR Fix does
+
+Increases the timeout delay so Windows is less aggressive about resetting the GPU driver.
+
+### When to use
+
+Enable the TDR Fix if you experience:
+- “Display driver stopped responding and has recovered” messages
+- Random game crashes or black screens related to GPU timeouts
+- Instability that improves after increasing the TDR delay
+
+### How to use
+
+1. Open **MPO-GPU-FIX**
+2. Toggle **TDR Fix** ON
+3. Reboot
+4. Test your games
+
+### Note
+
+This change only affects the timeout delay. For how Windows reacts after a timeout is detected, see the **TDRLevel** page.
