@@ -1,34 +1,38 @@
-## How do I use "Shader Cache" Dropdown?
+# Shader Cache (AMD)
 
-On AMD Systems only, there will be a dropdown for "Shader Cache".
+**Shader Cache** stores pre-compiled shaders so games do not have to recompile them every time they are needed. This normally improves loading times and reduces stuttering.
 
--AMD Optimized: Use amd caching tuning (Don't use this if you have bad frametime, can affect other games)
+On AMD systems the tool gives you three options:
 
--ON: Use Shader Cache as-is (Use this to solve the bad frametime, can affect other games)
+### Options explained
 
--OFF: Disable's the Shader Cache (Don't disable it, why would you?)
-Reboot to apply change.
+- **AMD Optimized**  
+  Uses AMD’s tuned/optimized caching behavior (default).  
+  Can sometimes cause worse frame times in specific games.
 
-***
+- **ON**  
+  Uses standard Shader Cache.  
+  Recommended if you have bad frame times / choppy feeling at high FPS.
 
-## What is a "Shader Cache":
+- **OFF**  
+  Completely disables Shader Cache.  
+  Not recommended in most cases (increases stuttering and loading times).
 
-Shader Cache allows for faster loading times in games and reduced CPU usage by compiling and storing frequently used game shaders, rather than regenerating them each time they are needed. Shader Cache is set to AMD optimized by default and can be disabled globally by setting the feature to off.
+### When to change it
 
-***
+Switch from **AMD Optimized** → **ON** if:
+- You have good average FPS but the game feels choppy or unresponsive
+- You notice inconsistent frame times
 
-## Why is there "AMD Optimized", "ON" and "OFF"?
+### How to use
 
-(AMD Optimized) has it's own settings/tuned rather than using plain shader cache (ON).
-(OFF) only disables Shader Cache.
+1. Open **MPO-GPU-FIX**
+2. Use the **Shader Cache** dropdown (AMD systems only)
+3. Select **ON** (or another option)
+4. Reboot
+5. Test the game that was having frame time issues
 
-***
+### Warning
 
-## Why does using AMD Optimized reduce my system performance?
-
-Well to be honest. It's a per case situation. For some games and per hardware. Having the Shader Cache use "AMD Optimized" will augment the time frame instead of reducing it. Resulting in a choppy feel and delayed response AT high fps. Which can be remediated by switching it to "ON" then rebooting.
-
-Sadly, this won't help on every game and can cause shittier frame time on some games.
-But for gamers that only play a specific game and knows it has shitty frame time, it would be the cherry on top.
-
-Disabling Shader Cache won't help your system benefit of it's use and can/will reduce your game's performance.
+- Changing Shader Cache can improve one game while slightly worsening another.
+- Disabling it completely (**OFF**) is rarely beneficial.
