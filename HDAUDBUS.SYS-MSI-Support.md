@@ -1,7 +1,7 @@
 This option enables **Message Signaled Interrupts** (MSI) mode for the AMD GPU audio driver (`HDAUDBUS.SYS`).
 
 > **Preview from the tool:**
-<img width="366" height="156" alt="image" src="https://github.com/user-attachments/assets/873802b9-fcfa-45a4-b7a9-a3624d622300" />
+<img width="425" height="237" alt="image" src="https://github.com/user-attachments/assets/931db3fd-3773-454a-8f33-962db50556e8" />
 
 ### What is MSI Mode?
 MSI is a more efficient way for devices to send interrupts to the CPU compared to the older line-based method. This can reduce latency and improve stability in some scenarios (especially with high refresh rate monitors or when using audio + gaming).
