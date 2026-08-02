@@ -2,7 +2,7 @@ This advanced feature allows switching between different DirectX compatibility m
 
 > **Preview from the tool:**
 
-<img width="648" height="276" alt="image" src="https://github.com/user-attachments/assets/e580ff25-6ca2-41f1-bd35-fcec5a314264" />
+<img width="444" height="449" alt="image" src="https://github.com/user-attachments/assets/fac17745-9703-4075-806f-bd0f83663c25" />
 
 
 ### Supported GPUs
