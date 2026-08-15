@@ -1,5 +1,3 @@
-# ULPS
-
 **ULPS** stands for **Ultra-Low Power State**.
 
 It is an AMD power-saving feature that puts the GPU into a very low power state when it is idle or under very light load. While useful for power efficiency (especially on laptops), it is known to cause frame time instability and stuttering on many desktop systems.
