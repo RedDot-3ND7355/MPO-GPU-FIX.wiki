@@ -1,5 +1,3 @@
-# MPO
-
 **MPO** stands for **Multi-Plane Overlay**.
 
 It is a Windows feature (introduced in Windows 8.1 and improved in Windows 10/11) that allows the Desktop Window Manager (DWM) to composite multiple independent layers (planes) on the GPU. This can improve efficiency for overlays, video playback, and windowed apps, but it is also a very common source of instability on modern GPUs.
