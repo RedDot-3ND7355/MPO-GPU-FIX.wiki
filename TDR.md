@@ -1,5 +1,3 @@
-# TDR
-
 **TDR** stands for **Timeout Detection and Recovery**.
 
 It is a Windows safety feature that monitors the graphics driver. If the GPU stops responding for too long (default is about 2 seconds), Windows resets the driver to try to recover. When this happens too aggressively, it can cause game crashes, black screens, or the classic “Display driver stopped responding and has recovered” message even when there is no real hardware problem.
