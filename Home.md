@@ -1,5 +1,3 @@
-# Home
-
 Welcome to the **MPO-GPU-FIX** wiki.
 
 This tool helps fix common GPU-related stuttering, crashes, black screens, and frame time issues on Windows by toggling several registry settings.
