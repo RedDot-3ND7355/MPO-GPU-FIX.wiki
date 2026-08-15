@@ -1,5 +1,3 @@
-# Shader Cache (AMD)
-
 **Shader Cache** stores pre-compiled shaders so games do not have to recompile them every time they are needed. This normally improves loading times and reduces stuttering.
 
 On AMD systems the tool gives you three options:
