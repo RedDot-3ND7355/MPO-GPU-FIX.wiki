@@ -1,5 +1,3 @@
-# HAGS
-
 **HAGS** stands for **Hardware-Accelerated GPU Scheduling**.
 
 Introduced in Windows 10 version 2004, this feature moves some GPU scheduling work from the CPU to the GPU itself. In theory this reduces latency and CPU overhead. In practice it can cause problems with overlays, game capture, and overall stability on many systems.
