@@ -1,5 +1,3 @@
-# TDRLevel
-
 **TDRLevel** controls how Windows reacts when a GPU timeout is detected by the TDR system.
 
 ### TDRLevel values
