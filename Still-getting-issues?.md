@@ -1,5 +1,3 @@
-# Still getting issues?
-
 If you still have problems after applying the MPO Fix (and optionally ULPS), try the following steps **in order**:
 
 ### 1. Basic system maintenance
