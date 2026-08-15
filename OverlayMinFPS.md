@@ -1,5 +1,3 @@
-# OverlayMinFPS Fix
-
 This tweak removes the performance cap that Windows sometimes applies to overlays (Discord, Steam, etc.).
 
 ### What it does
