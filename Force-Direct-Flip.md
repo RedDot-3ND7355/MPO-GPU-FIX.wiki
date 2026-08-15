@@ -1,5 +1,3 @@
-# Force Direct Flip
-
 **Force Direct Flip** is a Windows presentation tweak that encourages the system to use more efficient Direct Flip / Independent Flip paths, reducing DWM composition overhead.
 
 ### What it does
